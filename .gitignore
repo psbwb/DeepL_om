@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+masks/
+studies/
+resized/
+yolo/
+backend/venv
+.env*
+backend/temp/
+backend/local_data_store/
+backend/*.nii.gz
+backend/app/migrations/
+backend/alembic.ini
